@@ -1,5 +1,5 @@
 variable "AmiName" {
-	default = "ixnetwork-cloud-ami-26-6-2681-9-us-east-1-20261203-104553-b81852f3-030c-4879-9620-67f7e2563e1f"
+	default = "ixnetwork-cloud-ami-26-6-2681-9-us-east-1-20261214-174244-b81852f3-030c-4879-9620-67f7e2563e1f"
 	description = "AMI name used for deploying instances"
 	type = string
 }
