@@ -1,5 +1,5 @@
 variable "AmiName" {
-	default = "ixnetwork-cloud-ami-26-6-2681-9-us-east-1-20261214-174244-b81852f3-030c-4879-9620-67f7e2563e1f"
+	default = "ixnetwork-cloud-ami-27-0-2712-6-us-east-1-20261221-125515-b81852f3-030c-4879-9620-67f7e2563e1f"
 	description = "AMI name used for deploying instances"
 	type = string
 }
@@ -115,7 +115,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "26.6.0"
+	default = "27.0.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
